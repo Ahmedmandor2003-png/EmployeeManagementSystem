@@ -1,0 +1,107 @@
+﻿using System;
+using System.Collections.Generic;
+
+// Employee class to represent an employee
+class Employee
+{
+
+    // Properties of the Employee class
+    public int Id { get; set; }
+    public string Name { get; set; }
+    public int Age { get; set; }
+    public decimal Salary { get; set; }
+    public string Department { get; set; }
+
+    public string Country { get; set; }
+    public long PhoneNumber { get; set; }
+
+    // Constructor to initialize the employee object
+    public Employee(int id, string name, int age, decimal salary, string department, string country, long phoneNumber)
+    {
+        Id = id;
+        Name = name;
+        Age = age;
+        Salary = salary;
+        Department = department;
+        Country = country;
+        PhoneNumber = phoneNumber;  
+    }
+
+    // Method to display employee information
+    public void DisplayInfo()
+    {
+        Console.WriteLine($"Employee ID: {Id}");
+        Console.WriteLine($"Employee Name : {Name}");
+        Console.WriteLine($"Employee Age : {Age}");
+        Console.WriteLine($"Employee Salary : {Salary:C}");
+        Console.WriteLine($"Employee Department : {Department}");
+        Console.WriteLine($"Employee Country : {Country}");
+        Console.WriteLine($"Employee Phone Number : {PhoneNumber}");
+    }
+
+}
+
+// DataForEmployee class to manage employee data
+class DataForEmployee
+{
+    // Method to create and return a list of employees
+
+
+    static void Main()
+
+    {
+        // Create a list of employees
+        List<Employee> employees = new List<Employee>
+        {
+            new Employee(1,"Ahmed Khalf",22,5000, "IT", "Egypt", 1234567890),
+            new Employee(2,"Ali Ahmed",33,6000, "HR", "Saudi Arabia", 0987654321),
+            new Employee(3,"Sara Ali",29,7000, "Finance", "UAE", 1122334455),
+            new Employee(4,"Mohamed Hassan",44,8000,"Team Lead", "Egypt", 5566778899),
+            new Employee(5,"Fatma Mohamed",31,9000, "Marketing", "Kuwait", 9988776655),
+            new Employee(6,"Omar Khaled",27,10000, "Sales", "Qatar", 4433221100),
+            new Employee(7,"Laila Ahmed",35,11000, "Technical Support", "Bahrain", 3322110099),
+            new Employee(8,"Ahmed Omar",28,12000, "Frontend Developer", "Egypt", 2211009988)
+
+        };
+
+        while (true)
+        {
+
+            Console.Write("Enter Employee ID to search: ");
+            string? input = Console.ReadLine();
+            if (!int.TryParse(input, out int searchId))
+            {
+                Console.WriteLine("Invalid ID. Please enter a valid integer.");
+                continue;
+            }
+
+            bool found = false;
+
+
+            // Display information of all employees
+            foreach (Employee emp in employees)
+            {
+
+                if (emp.Id == searchId)
+                {
+                    emp.DisplayInfo();
+                    found = true;
+                    break;
+                }
+
+
+            }
+            if (!found)
+            {
+                Console.WriteLine("Employee not found.");
+            }
+
+            //Console.ReadLine();
+
+        }
+
+
+   
+    }
+}
+
