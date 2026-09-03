@@ -40,6 +40,7 @@ class Employee
         Console.WriteLine($"Employee Department : {Department}");
         Console.WriteLine($"Employee Country : {Country}");
         Console.WriteLine($"Employee Phone Number : {PhoneNumber}");
+        Console.WriteLine($"Employee Contract : {Contract}");
     }
 
 }
@@ -65,7 +66,7 @@ class DataForEmployee
         // Create a list of employees
         List<Employee> employees = new List<Employee>
         {
-            new Employee(1,"Ahmed Khalf",22,5000, "IT", "Egypt", "1234567890",Contract.Freelance),
+            new Employee(1,"Ahmed Khalf",22,50000, "IT", "Egypt", "1234567890",Contract.Freelance),
             new Employee(2,"Ali Ahmed",33,6000, "HR", "Saudi Arabia", "0987654321",Contract.PartTime),
             new Employee(3,"Sara Ali",29,7000, "Finance", "UAE", "1122334455",Contract.FullTime),
             new Employee(4,"Mohamed Hassan",44,8000,"Team Lead", "Egypt", "5566778899",Contract.Freelance),
