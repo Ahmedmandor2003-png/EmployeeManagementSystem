@@ -18,7 +18,7 @@ class Employee
 
 
     // Constructor to initialize the employee object
-    public Employee(int id, string name, int age, decimal salary, string department, string country, string phoneNumber,Contract Contract)
+    public Employee(int id, string name, int age, decimal salary, string department, string country, string phoneNumber, Contract contract)
     {
         Id = id;
         Name = name;
@@ -27,7 +27,7 @@ class Employee
         Department = department;
         Country = country;
         PhoneNumber = phoneNumber;
-        Contract = Contract;
+        this.Contract = contract;
     }
 
     // Method to display employee information
@@ -74,7 +74,7 @@ class DataForEmployee
             new Employee(6,"Omar Khaled",27,10000, "Sales", "Qatar", "4433221100",Contract.PartTime),
             new Employee(7,"Laila Ahmed",35,11000, "Technical Support", "Bahrain", "3322110099",Contract.Casual),
             new Employee(8,"Ahmed Omar",28,12000, "Frontend Developer", "Egypt", "2211009988",Contract.Freelance),
-            new Employee(9,"Yousef Ahmed", 22,20000,"General Manager", "Egypt", "52627627262",Contract.FullTime)
+            new Employee(9,"Yousef Ahmed", 52,200000,"General Manager", "Egypt", "52627627262",Contract.FullTime)
 
         };
 
@@ -93,7 +93,7 @@ class DataForEmployee
             bool found = false;
 
 
-            // Display information of all employees
+            //foreach loop for search with id -->
             foreach (Employee emp in employees)
             {
 
@@ -111,7 +111,7 @@ class DataForEmployee
                 Console.WriteLine("Employee not found.");
             }
 
-            //Console.ReadLine();
+            
 
         }
 
