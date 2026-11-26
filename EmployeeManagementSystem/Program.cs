@@ -27,7 +27,8 @@ class Employee
         Department = department;
         Country = country;
         PhoneNumber = phoneNumber;
-        this.Contract = contract;
+        this.Contract = contract; 
+
     }
 
     // Method to display employee information
